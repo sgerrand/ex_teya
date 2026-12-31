@@ -809,7 +809,7 @@ Install dependencies and git hooks:
 mix setup
 ```
 
-`./bin/setup` installs [actionlint](https://github.com/rhysd/actionlint),
+`./bin/setup` installs [arbitre](https://github.com/jdx/arbitre),
 [check-jsonschema](https://github.com/python-jsonschema/check-jsonschema), and
 [Lefthook](https://github.com/evilmartians/lefthook) via Homebrew, then
 activates the pre-commit hooks.

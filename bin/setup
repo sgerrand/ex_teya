@@ -3,5 +3,7 @@ set -euo pipefail
 
 brew tap akiomik/mado https://github.com/akiomik/mado.git
 brew install mado
-brew install actionlint check-jsonschema lefthook
+brew install check-jsonschema lefthook
+brew tap jdx/arbitre https://github.com/jdx/arbitre
+brew install --cask jdx/arbitre/arbitre
 lefthook install
